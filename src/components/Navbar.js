@@ -89,7 +89,7 @@ function Navbar() {
                 </a>
                 <ul className="dropdown-menu bg-dark text-white" aria-labelledby="gamesDropdown">
                   <li>
-                    <a className="dropdown-item bg-dark text-white" target="_blank" rel="noopener noreferrer" href="https://dicechess.silentkillerop.me">Dice Chess</a>
+                    <a className="dropdown-item bg-dark text-white" target="_blank" rel="noopener noreferrer" href="https://dice.silentkillerop.me">Dice Chess</a>
                   </li>
                   <li>
                     <a className="dropdown-item bg-dark text-white" target="_blank" rel="noopener noreferrer" href="https://ultimatetictactoe.silentkillerop.me">Ultimate Tic Tac Toe</a>
