@@ -17,14 +17,14 @@ const games = [
   },
   {
     name: "Dice Chess",
-    href: "https://dice.silentkillerop.me",
-    extra: [["How to play", "https://dice.silentkillerop.me/how-to-play"], ["Rules", "https://dice.silentkillerop.me/rules"], ["Strategy", "https://dice.silentkillerop.me/strategy"], ["Odds calculator", "https://dice.silentkillerop.me/odds-calculator"]],
+    href: "https://dicechess.silentkillerop.me",
+    extra: [["How to play", "https://dicechess.silentkillerop.me/how-to-play"], ["Rules", "https://dicechess.silentkillerop.me/rules"], ["Strategy", "https://dicechess.silentkillerop.me/strategy"], ["Odds calculator", "https://dicechess.silentkillerop.me/odds-calculator"]],
     tag: "Chess variant",
     body: [
       "Dice Chess keeps the board and pieces of normal chess but adds a roll of the dice to every turn. The dice decide which type of piece you are allowed to move, so you can no longer plan a perfect line in advance. You have to adapt to what the roll gives you.",
       "It rewards flexible thinking: a great plan can be stalled by a bad roll, and a quiet position can suddenly turn tactical. It is a good way to play chess with friends who find regular games too predictable.",
       "Tip: keep several pieces of different types developed and protected, so almost any roll gives you a useful move.",
-      "You can play on one screen or send a friend an invite link for a live online game. New to it? Start with the Dice Chess guides: how to play, the full rules, strategy tips, and an odds calculator that shows how likely you are to roll the piece you need (all at dice.silentkillerop.me).",
+      "You can play on one screen or send a friend an invite link for a live online game. New to it? Start with the Dice Chess guides: how to play, the full rules, strategy tips, and an odds calculator that shows how likely you are to roll the piece you need (all at dicechess.silentkillerop.me).",
     ],
   },
   {

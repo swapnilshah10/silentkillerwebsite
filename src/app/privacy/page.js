@@ -13,7 +13,7 @@ export default function Privacy() {
       <p>
         This policy explains what information is collected when you use <strong>silentkillerop.me</strong> and its
         subdomains (including <a href="https://atomreaction.silentkillerop.me">atomreaction.silentkillerop.me</a>,{" "}
-        <a href="https://dice.silentkillerop.me">dice.silentkillerop.me</a> and{" "}
+        <a href="https://dicechess.silentkillerop.me">dicechess.silentkillerop.me</a> and{" "}
         <a href="https://ultimatetictactoe.silentkillerop.me">ultimatetictactoe.silentkillerop.me</a>), who receives it,
         and the choices you have. The sites are run by Swapnil Shah as a personal project.
       </p>

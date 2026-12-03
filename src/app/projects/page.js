@@ -14,7 +14,7 @@ const Projects = () => {
       title: 'Dice Chess',
       description: 'A chess variant where the dice roll decides which piece you can move. Online play with friends over a server-authoritative WebSocket backend, plus rules, strategy and odds guides.',
       technologies: ['Next.js', 'TypeScript', 'WebSockets', 'Node.js'],
-      link: 'https://dice.silentkillerop.me',
+      link: 'https://dicechess.silentkillerop.me',
     },
     {
       title: 'Ultimate Tic Tac Toe',
