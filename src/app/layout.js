@@ -16,7 +16,7 @@ export const metadata = {
   },
   description:
     "Atom Reaction is a free online multiplayer strategy game. Rules, strategy guides and play links, plus browser games, videos and projects by Swapnil Shah.",
-  keywords: ["SilentKillerOP", "BGMI", "TDM", "chess shorts", "Swapnil Shah", "web projects", "Dice Chess", "Atom Reaction"],
+  keywords: ["SilentKillerOP", "BGMI", "TDM", "chess shorts", "Swapnil Shah", "web projects", "Dice Chess", "Wordle", "Atom Reaction"],
   authors: [{ name: "Swapnil Shah" }],
   alternates: { canonical: "/" },
   openGraph: {

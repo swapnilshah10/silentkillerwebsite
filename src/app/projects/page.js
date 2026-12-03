@@ -1,4 +1,4 @@
-export const metadata = { title: "Projects", description: "Personal projects by Swapnil Shah: Atom Reaction, Dice Chess, Ultimate Tic Tac Toe and more.", alternates: { canonical: "/projects" } };
+export const metadata = { title: "Projects", description: "Personal projects by Swapnil Shah: Atom Reaction, Dice Chess, Wordle, Ultimate Tic Tac Toe and more.", alternates: { canonical: "/projects" } };
 
 const Projects = () => {
   let background_url =  "/background.jpg";
@@ -12,9 +12,15 @@ const Projects = () => {
     },
     {
       title: 'Dice Chess',
-      description: 'A chess variant where the dice roll decides which piece you can move. Online play with friends over a server-authoritative WebSocket backend, plus rules, strategy and odds guides.',
+      description: 'A chess variant where the dice roll decides which piece you can move, plus a full-rules classic chess mode. Invite-a-friend online play over a server-authoritative WebSocket backend, time controls, takebacks, move history, and 22 guide pages. Runs in a hardened read-only container.',
       technologies: ['Next.js', 'TypeScript', 'WebSockets', 'Node.js'],
       link: 'https://dicechess.silentkillerop.me',
+    },
+    {
+      title: 'Wordle',
+      description: 'An original daily word game with an Unlimited mode. The server owns the answer and scores every guess, so the solution never reaches the browser. Runs on demand in a locked-down container with no memory used when idle.',
+      technologies: ['React', 'TypeScript', 'Express', 'Docker', 'Playwright'],
+      link: 'https://wordle.silentkillerop.me',
     },
     {
       title: 'Ultimate Tic Tac Toe',

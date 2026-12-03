@@ -59,7 +59,7 @@ function About() {
       </p>
       <p>
         The <a href="/games">Games</a> page has three browser games I built
-        myself, Atom Reaction, Dice Chess and Ultimate Tic Tac Toe, and the{" "}
+        myself, Atom Reaction, Dice Chess, Wordle and Ultimate Tic Tac Toe, and the{" "}
         <a href="/projects">Projects</a> page lists the other things I have
         made, from web apps to a trading toolkit.
       </p>

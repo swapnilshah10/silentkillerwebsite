@@ -67,8 +67,8 @@ export default function Home() {
 
       <h2>About this site</h2>
       <p>
-        SilentKillerOP is a personal project by Swapnil Shah, a software developer from Mumbai. Atom Reaction, Dice Chess
-        and Ultimate Tic Tac Toe are games I built and host myself. See <Link href="/games">all my games</Link>, my{" "}
+        SilentKillerOP is a personal project by Swapnil Shah, a software developer from Mumbai. Atom Reaction, Dice Chess,
+        Wordle and Ultimate Tic Tac Toe are games I built and host myself. See <Link href="/games">all my games</Link>, my{" "}
         <Link href="/projects">developer projects</Link>, my <Link href="/videos">gameplay and chess videos</Link>, or{" "}
         <Link href="/about">read more about me</Link>. Questions or bug reports are welcome on the{" "}
         <Link href="/contact">contact page</Link>.

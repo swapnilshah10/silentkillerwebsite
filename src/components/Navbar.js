@@ -92,6 +92,9 @@ function Navbar() {
                     <a className="dropdown-item bg-dark text-white" target="_blank" rel="noopener noreferrer" href="https://dicechess.silentkillerop.me">Dice Chess</a>
                   </li>
                   <li>
+                    <a className="dropdown-item bg-dark text-white" target="_blank" rel="noopener noreferrer" href="https://wordle.silentkillerop.me">Wordle</a>
+                  </li>
+                  <li>
                     <a className="dropdown-item bg-dark text-white" target="_blank" rel="noopener noreferrer" href="https://ultimatetictactoe.silentkillerop.me">Ultimate Tic Tac Toe</a>
                   </li>
                   <li>

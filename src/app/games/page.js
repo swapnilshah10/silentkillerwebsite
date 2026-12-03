@@ -1,6 +1,6 @@
 export const metadata = {
   title: "Free Browser Games",
-  description: "Play Atom Reaction, Dice Chess and Ultimate Tic Tac Toe free in your browser. Rules, tips and links to play.",
+  description: "Play Atom Reaction, Dice Chess, Wordle and Ultimate Tic Tac Toe free in your browser. Rules, tips and links to play.",
   alternates: { canonical: "/games" },
 };
 
@@ -24,7 +24,17 @@ const games = [
       "Dice Chess keeps the board and pieces of normal chess but adds a roll of the dice to every turn. The dice decide which type of piece you are allowed to move, so you can no longer plan a perfect line in advance. You have to adapt to what the roll gives you.",
       "It rewards flexible thinking: a great plan can be stalled by a bad roll, and a quiet position can suddenly turn tactical. It is a good way to play chess with friends who find regular games too predictable.",
       "Tip: keep several pieces of different types developed and protected, so almost any roll gives you a useful move.",
-      "You can play on one screen or send a friend an invite link for a live online game. New to it? Start with the Dice Chess guides: how to play, the full rules, strategy tips, and an odds calculator that shows how likely you are to roll the piece you need (all at dicechess.silentkillerop.me).",
+      "You can play on one screen or send a friend an invite link for a live online game. There is also a classic chess mode with full rules, seven time controls, takebacks, and a move list you can click through to replay the game. New to it? Start with the Dice Chess guides: how to play, the full rules, strategy tips, and an odds calculator that shows how likely you are to roll the piece you need (all at dicechess.silentkillerop.me).",
+    ],
+  },
+  {
+    name: "Wordle",
+    href: "https://wordle.silentkillerop.me",
+    tag: "Word puzzle",
+    body: [
+      "Guess the hidden five-letter word in six tries. After each guess, every letter turns green if it is in the right spot, yellow if it is in the word but somewhere else, and grey if it is not in the word at all. Use the clues to narrow it down.",
+      "There is a daily word that is the same for everyone, and an Unlimited mode for as many extra rounds as you want. The answer is kept on the server and each guess is scored there, so it cannot be looked up in the page. It works on desktop and mobile in light or dark theme.",
+      "Tip: open with a word that has several different common vowels, then use your second guess to test new letters instead of repeating yellow ones.",
     ],
   },
   {
@@ -43,7 +53,7 @@ export default function Games() {
   return (
     <main className="prose-page prose-page--wide">
       <h1>Free Browser Games</h1>
-      <p>Three small games I built and host myself. They run in any modern browser, on desktop and mobile, with no download and no sign-up needed.</p>
+      <p>Four small games I built and host myself. They run in any modern browser, on desktop and mobile, with no download and no sign-up needed.</p>
 
       {games.map((g) => (
         <section key={g.name} className="game-block">
