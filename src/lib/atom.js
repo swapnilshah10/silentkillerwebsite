@@ -1,4 +1,4 @@
-export const PLAY_URL = "https://atomreaction.silentkillerop.me";
+export const PLAY_URL = "https://atomreaction.in";
 
 export const faqs = [
   { q: "Is Atom Reaction free?", a: "Yes. It is free to play in any modern browser on phone, tablet or computer. There is nothing to download and you do not need an account." },

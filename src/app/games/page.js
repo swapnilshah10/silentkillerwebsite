@@ -7,7 +7,7 @@ export const metadata = {
 const games = [
   {
     name: "Atom Reaction",
-    href: "https://atomreaction.silentkillerop.me",
+    href: "https://atomreaction.in",
     tag: "Multiplayer strategy",
     body: [
       "Atom Reaction is an online multiplayer take on the classic chain-reaction board game. Players take turns placing orbs on a grid. Every cell has a critical mass: when a cell fills up it explodes, sending one orb to each neighbouring cell and converting them to your colour. Those neighbours can explode in turn, which is where the chain reactions come from.",

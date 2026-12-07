@@ -8,7 +8,7 @@ const Projects = () => {
       title: 'Atom Reaction',
       description: 'Online multiplayer and battle-royale Chain Reaction board game with a FastAPI + WebSockets backend, Canvas 2D React frontend, Postgres, and Google sign-in.',
       technologies: ['React', 'FastAPI', 'WebSockets', 'PostgreSQL', 'Docker'],
-      link: 'https://atomreaction.silentkillerop.me',
+      link: 'https://atomreaction.in',
     },
     {
       title: 'Dice Chess',

@@ -14,7 +14,7 @@ export default function Page() {
       <h1>How to play Atom Reaction</h1>
       <p>
         Atom Reaction is easy to start and hard to master. This page explains every rule, with a worked example so you can
-        see exactly how a chain reaction unfolds. When you are ready, <a href="https://atomreaction.silentkillerop.me" target="_blank" rel="noopener noreferrer">open the game</a> and
+        see exactly how a chain reaction unfolds. When you are ready, <a href="https://atomreaction.in" target="_blank" rel="noopener noreferrer">open the game</a> and
         try it.
       </p>
 
