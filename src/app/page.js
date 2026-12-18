@@ -1,79 +1,159 @@
 import Link from "next/link";
-import { PlayButton, GuideLinks, FaqList, FaqJsonLd } from "@/components/AtomPage";
+import Image from "next/image";
+import styles from "./home.module.css";
+
+const TITLE = "Free Browser Games by Swapnil Shah: Atom Reaction and Dice Chess | SilentKillerOP";
+const DESC =
+  "Play Atom Reaction, a chain-reaction strategy game for up to 16 players, and Dice Chess, chess where the dice pick your piece. Free in your browser, no download, also on itch.io.";
 
 export const metadata = {
-  title: { absolute: "Atom Reaction: Free Online Strategy Game, Rules and Guides | SilentKillerOP" },
-  description:
-    "Atom Reaction is a free online multiplayer strategy game. Learn the rules, read strategy guides and play with friends or bots in your browser, no download needed.",
+  title: { absolute: TITLE },
+  description: DESC,
   alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    siteName: "SilentKillerOP",
+    url: "https://silentkillerop.me",
+    title: "Free browser games by Swapnil Shah: Atom Reaction and Dice Chess",
+    description: DESC,
+    images: [{ url: "/home/og-home.png", width: 1200, height: 630, alt: "Atom Reaction and Dice Chess, free browser games by Swapnil Shah" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    creator: "@swapnilshah102",
+    title: "Free browser games by Swapnil Shah: Atom Reaction and Dice Chess",
+    description: DESC,
+    images: ["/home/og-home.png"],
+  },
+};
+
+const GAMES = [
+  {
+    key: "atom",
+    name: "Atom Reaction",
+    tag: "One move. Total chain reaction.",
+    img: "/home/atom-reaction-card.jpg",
+    icon: "/home/atom-reaction-icon.png",
+    alt: "Atom Reaction how to play card: tap a cell, hit critical mass, chain and conquer",
+    text: [
+      "A turn-based strategy game for two to sixteen players. Place an orb, push a cell to critical mass and watch it explode into its neighbours, flipping everything it touches to your colour. One well-timed move can swallow half the board.",
+      "Play online with a room link, practise against four bot levels, pass and play on one device, try Battle Royale or solve the daily puzzle. It runs on any phone or laptop.",
+    ],
+    play: "https://atomreaction.in",
+    playLabel: "Play Atom Reaction",
+    itch: "https://silentkillerop.itch.io/atom-reaction",
+    yt: "https://www.youtube.com/@AtomReactionGame",
+  },
+  {
+    key: "dice",
+    name: "Dice Chess",
+    tag: "Chess, but the dice pick your piece.",
+    img: "/home/dice-chess-card.jpg",
+    icon: "/home/dice-chess-icon.png",
+    alt: "Dice Chess how to play card: roll 3 dice, move that piece, capture the king",
+    text: [
+      "Real chess with one twist: you roll three dice, and the dice decide which piece you may move. Plan for every roll, bluff your way through a bad one and capture the king.",
+      "Play a friend with an invite link, face Stockfish at three levels, or switch to normal chess with clocks. Free, no sign-up.",
+    ],
+    play: "https://dicechess.silentkillerop.me",
+    playLabel: "Play Dice Chess",
+    itch: "https://silentkillerop.itch.io/dice-chess",
+    yt: "https://www.youtube.com/@DiceChessGame",
+  },
+];
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    { "@type": "WebSite", name: "SilentKillerOP", url: "https://silentkillerop.me" },
+    {
+      "@type": "VideoGame",
+      name: "Atom Reaction",
+      url: "https://atomreaction.in",
+      applicationCategory: "Game",
+      genre: "Strategy",
+      description: "Free online chain-reaction strategy game for two to sixteen players.",
+      author: { "@type": "Person", name: "Swapnil Shah" },
+    },
+    {
+      "@type": "VideoGame",
+      name: "Dice Chess",
+      url: "https://dicechess.silentkillerop.me",
+      applicationCategory: "Game",
+      genre: "Board game",
+      description: "Chess where the roll of three dice decides which piece you may move.",
+      author: { "@type": "Person", name: "Swapnil Shah" },
+    },
+  ],
 };
 
 export default function Home() {
   return (
-    <main className="prose-page prose-page--wide">
-      <FaqJsonLd />
-      <p className="prose-meta">Free browser game by Swapnil Shah</p>
-      <h1>Atom Reaction: the free online atom strategy game</h1>
-      <p>
-        Atom Reaction is a turn-based strategy game for two to sixteen players. You place orbs on a grid, and when a cell
-        holds too many orbs it explodes, spreading to its neighbours and turning them to your colour. Those neighbours can
-        explode in turn, which is where the chain reactions come from. The last player with orbs on the board wins.
-      </p>
-      <p>
-        It runs in any browser on phone, tablet or computer. There is nothing to download and no account is needed. Play
-        online with friends by sharing a room link, practise against computer players, or try Battle Royale mode where the
-        board keeps shrinking.
-      </p>
-      <PlayButton />
+    <main className={styles.home}>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
-      <h2>What makes it fun</h2>
-      <ul>
-        <li><strong>Easy to learn.</strong> The whole rule set fits in a minute: place an orb, reach critical mass, explode.</li>
-        <li><strong>Deep to master.</strong> Strong players plan chains several moves ahead and set traps in their own corners.</li>
-        <li><strong>Quick matches.</strong> A small board finishes in a few minutes, a large group board makes a longer party game.</li>
-        <li><strong>Play your way.</strong> Online rooms, pass and play on one device, four bot levels and a new daily puzzle.</li>
-      </ul>
+      <section className={styles.hero}>
+        <p className={styles.kicker}>SilentKillerOP</p>
+        <h1>Free browser games, built by Swapnil Shah</h1>
+        <p className={styles.lede}>
+          Two games you can play right now on any phone or laptop. No download, no account.
+        </p>
+        <div className={styles.heroActions}>
+          <a className={`${styles.btn} ${styles.atomBtn}`} href="https://atomreaction.in">Play Atom Reaction</a>
+          <a className={`${styles.btn} ${styles.diceBtn}`} href="https://dicechess.silentkillerop.me">Play Dice Chess</a>
+        </div>
+      </section>
 
-      <h2>The rules in short</h2>
-      <p>
-        Every cell can hold a limited number of orbs before it explodes. That limit, called critical mass, equals the
-        number of neighbours the cell has: 2 for a corner, 3 for an edge and 4 for any inner cell. On your turn you add one
-        orb to an empty cell or to a cell that already holds your colour. If the cell reaches its limit it explodes and
-        sends one orb to each neighbouring cell, and every orb that lands changes to your colour. Read the{" "}
-        <Link href="/atom-reaction/how-to-play">full rules with a worked example</Link>.
-      </p>
+      <section className={styles.games} aria-label="Games">
+        {GAMES.map((g) => (
+          <article key={g.key} className={`${styles.card} ${styles[g.key]}`}>
+            <a href={g.play} className={styles.shot} aria-label={g.playLabel}>
+              <Image src={g.img} alt={g.alt} width={1280} height={720} sizes="(max-width: 900px) 100vw, 560px" />
+            </a>
+            <div className={styles.body}>
+              <div className={styles.head}>
+                <Image src={g.icon} alt="" width={56} height={56} className={styles.icon} />
+                <div>
+                  <h2>{g.name}</h2>
+                  <p className={styles.tag}>{g.tag}</p>
+                </div>
+              </div>
+              {g.text.map((t) => <p key={t}>{t}</p>)}
+              <div className={styles.links}>
+                <a className={`${styles.btn} ${styles.primary}`} href={g.play}>{g.playLabel}</a>
+                <a className={styles.ghost} href={g.itch} rel="noopener">itch.io</a>
+                <a className={styles.ghost} href={g.yt} rel="noopener">YouTube</a>
+              </div>
+            </div>
+          </article>
+        ))}
+      </section>
 
-      <h2>Ways to play</h2>
-      <ul>
-        <li><strong>Play with friends online.</strong> Create a room, share the code in any chat and start when everyone has joined. Up to 16 players, with a timer on every turn and bots that step in when someone leaves.</li>
-        <li><strong>Play against the computer.</strong> Four levels from Easy to Nightmare, so there is a challenge for beginners and experts alike.</li>
-        <li><strong>Pass and play.</strong> Share one phone or laptop with a friend for a quick two player game.</li>
-        <li><strong>Battle Royale.</strong> Whole rows and columns burn away as the match goes on, forcing a decisive finish.</li>
-        <li><strong>Daily puzzle.</strong> One fresh challenge a day, the same for everyone.</li>
-      </ul>
-      <p>See every mode in detail on the <Link href="/atom-reaction/modes">game modes page</Link>.</p>
+      <section className={styles.itch}>
+        <div>
+          <h2>Also on itch.io</h2>
+          <p>Both games have pages on itch.io, where you can play in the browser, follow updates and read devlogs.</p>
+        </div>
+        <a className={`${styles.btn} ${styles.outline}`} href="https://silentkillerop.itch.io" rel="noopener">Visit silentkillerop.itch.io</a>
+      </section>
 
-      <h2>Want to win more?</h2>
-      <p>
-        The biggest improvement for new players is counting. Before you place an orb, work out how many more orbs each
-        nearby cell needs to explode, and never stack a cell next to an opponent&apos;s loaded cell. Our{" "}
-        <Link href="/atom-reaction/strategy">strategy guide</Link> collects ten tips for every stage of the game.
-      </p>
-
-      <GuideLinks />
-
-      <h2>Frequently asked questions</h2>
-      <FaqList />
-
-      <h2>About this site</h2>
-      <p>
-        SilentKillerOP is a personal project by Swapnil Shah, a software developer from Mumbai. Atom Reaction, Dice Chess,
-        Wordle and Ultimate Tic Tac Toe are games I built and host myself. See <Link href="/games">all my games</Link>, my{" "}
-        <Link href="/projects">developer projects</Link>, my <Link href="/videos">gameplay and chess videos</Link>, or{" "}
-        <Link href="/about">read more about me</Link>. Questions or bug reports are welcome on the{" "}
-        <Link href="/contact">contact page</Link>.
-      </p>
-      <PlayButton>Start a game now</PlayButton>
+      <section className={styles.more}>
+        <h2>Learn and explore</h2>
+        <ul>
+          <li><Link href="/atom-reaction/how-to-play">Atom Reaction: how to play</Link></li>
+          <li><Link href="/atom-reaction/strategy">Atom Reaction: strategy guide</Link></li>
+          <li><Link href="/atom-reaction/modes">Atom Reaction: game modes</Link></li>
+          <li><Link href="/atom-reaction/faq">Atom Reaction: FAQ</Link></li>
+          <li><Link href="/games">All my games</Link></li>
+          <li><Link href="/projects">Developer projects</Link></li>
+          <li><Link href="/videos">Gameplay and chess videos</Link></li>
+          <li><Link href="/about">About me</Link></li>
+        </ul>
+        <p className={styles.about}>
+          I&apos;m Swapnil Shah, a software developer from Mumbai. I design, build and host these games myself. Bug reports
+          and ideas are welcome on the <Link href="/contact">contact page</Link>.
+        </p>
+      </section>
     </main>
   );
 }

@@ -1,0 +1,56 @@
+.home { max-width: 1120px; margin: 0 auto; padding: 3.5rem 1.25rem 4rem; color: var(--text); font-family: var(--font-sans); }
+.home h1, .home h2 { font-family: var(--font-serif); color: #fff; line-height: 1.15; }
+.home a { text-decoration: none; }
+
+.hero { text-align: center; padding: 2.5rem 0 3rem; position: relative; }
+.hero::before { content: ""; position: absolute; inset: -2rem -10% auto; height: 340px; z-index: -1; background: radial-gradient(ellipse at 50% 0%, rgba(201,169,110,.22), transparent 70%); }
+.kicker { letter-spacing: .32em; text-transform: uppercase; font-size: .78rem; color: var(--gold); margin-bottom: 1rem; }
+.hero h1 { font-size: clamp(2.2rem, 6vw, 4rem); font-weight: 700; max-width: 18ch; margin: 0 auto 1rem; }
+.lede { color: #cfcac0; font-size: clamp(1.02rem, 2.2vw, 1.2rem); max-width: 40ch; margin: 0 auto 1.8rem; }
+.heroActions { display: flex; gap: .8rem; justify-content: center; flex-wrap: wrap; }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: .7rem 1.4rem; border-radius: 12px; font-weight: 600; font-size: 1rem; transition: transform .15s, box-shadow .15s, background .15s; }
+.btn:hover { transform: translateY(-2px); }
+.btn:focus-visible, .ghost:focus-visible, .shot:focus-visible, .more a:focus-visible { outline: 2px solid var(--gold-soft); outline-offset: 3px; }
+.atomBtn { background: #00e5ff; color: #04121a; box-shadow: 0 6px 24px rgba(0,229,255,.28); }
+.diceBtn { background: #81b64c; color: #0e1a05; box-shadow: 0 6px 24px rgba(129,182,76,.28); }
+.outline { border: 1px solid var(--gold); color: var(--gold-soft); }
+.outline:hover { background: rgba(201,169,110,.1); }
+
+.games { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
+.card { display: flex; flex-direction: column; border-radius: 20px; overflow: hidden; background: linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.02)); border: 1px solid var(--line); box-shadow: 0 20px 50px rgba(0,0,0,.45); }
+.atom { border-color: rgba(0,229,255,.28); }
+.dice { border-color: rgba(129,182,76,.35); }
+.shot { display: block; line-height: 0; overflow: hidden; }
+.shot img { width: 100%; height: auto; transition: transform .4s; }
+.card:hover .shot img { transform: scale(1.03); }
+.body { padding: 1.4rem 1.5rem 1.6rem; display: flex; flex-direction: column; gap: .8rem; flex: 1; }
+.body p { color: #cfcac0; margin: 0; line-height: 1.65; font-size: 1rem; }
+.head { display: flex; align-items: center; gap: .9rem; }
+.icon { border-radius: 14px; width: 56px; height: 56px; flex: none; }
+.head h2 { font-size: 1.7rem; margin: 0; }
+.tag { margin: .1rem 0 0 !important; font-size: .95rem !important; }
+.atom .tag { color: #00e5ff !important; }
+.dice .tag { color: #9bd062 !important; }
+.links { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: auto; padding-top: .6rem; }
+.primary { background: var(--gold); color: #1a1405; }
+.atom .primary { background: #00e5ff; color: #04121a; }
+.dice .primary { background: #81b64c; color: #0e1a05; }
+.ghost { display: inline-flex; align-items: center; min-height: 46px; padding: .6rem 1.1rem; border-radius: 12px; border: 1px solid rgba(255,255,255,.18); color: #ece8df; font-weight: 500; }
+.ghost:hover { background: rgba(255,255,255,.08); }
+
+.itch { margin-top: 1.5rem; display: flex; align-items: center; justify-content: space-between; gap: 1.2rem; flex-wrap: wrap; padding: 1.6rem 1.8rem; border-radius: 18px; border: 1px solid var(--line); background: rgba(201,169,110,.06); }
+.itch h2 { font-size: 1.5rem; margin: 0 0 .3rem; }
+.itch p { margin: 0; color: #cfcac0; max-width: 56ch; }
+
+.more { margin-top: 3rem; }
+.more h2 { font-size: 1.5rem; margin-bottom: 1rem; }
+.more ul { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: .6rem; padding: 0; margin-bottom: 1.6rem; }
+.more li a { display: block; padding: .8rem 1rem; border-radius: 12px; border: 1px solid var(--line); color: var(--gold-soft); background: var(--surface); }
+.more li a:hover { background: var(--surface-hover); color: #fff; }
+.about { color: #aaa69d; max-width: 70ch; line-height: 1.7; }
+.about a { color: var(--gold); text-decoration: underline; text-underline-offset: 3px; }
+
+@media (max-width: 900px) { .games { grid-template-columns: 1fr; } }
+@media (max-width: 480px) { .home { padding-top: 2rem; } .btn, .heroActions .btn { width: 100%; } .links .btn { flex: 1 1 100%; } }
+@media (prefers-reduced-motion: reduce) { .btn, .shot img { transition: none; } .btn:hover, .card:hover .shot img { transform: none; } }
