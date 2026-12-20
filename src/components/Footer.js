@@ -97,8 +97,8 @@ function Footer() {
           style={{ backgroundColor: (0, 0, 0, 0.05) }}
         >
           <nav aria-label="Footer" className="footer-links">
-            <a href="/atom-reaction/how-to-play">How to play</a>
-            <a href="/atom-reaction/strategy">Strategy</a>
+            <a href="https://atomreaction.in/how-to-play">How to play</a>
+            <a href="https://atomreaction.in/chain-reaction-strategy">Strategy</a>
             <a href="/games">Games</a>
             <a href="/projects">Projects</a>
             <a href="/about">About</a>

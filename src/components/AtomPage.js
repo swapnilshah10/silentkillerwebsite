@@ -14,7 +14,7 @@ export function GuideLinks({ exclude }) {
     <>
       <h2>More Atom Reaction guides</h2>
       <ul>
-        {guides.filter((g) => g.href !== exclude).map((g) => (
+        {guides.filter((g) => g.local !== exclude).map((g) => (
           <li key={g.href}><Link href={g.href}><strong>{g.title}</strong></Link>: {g.blurb}</li>
         ))}
       </ul>

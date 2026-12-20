@@ -14,9 +14,9 @@ export const faqs = [
 import { articles } from "./articles";
 
 export const guides = [
-  { href: "/atom-reaction/how-to-play", title: "How to play", blurb: "The complete rules, critical mass numbers and a worked example of a chain reaction." },
-  { href: "/atom-reaction/strategy", title: "Strategy guide", blurb: "Ten practical tips for the opening, middle game, endgame and Battle Royale." },
-  { href: "/atom-reaction/modes", title: "Game modes", blurb: "Online rooms, bots, pass and play, daily puzzle and Battle Royale explained." },
-  { href: "/atom-reaction/faq", title: "FAQ", blurb: "Quick answers about players, bots, accounts and installing the game." },
-  ...articles.map((a) => ({ href: `/atom-reaction/${a.slug}`, title: a.h1.replace(/^Atom Reaction /, "").replace(/^./, (c) => c.toUpperCase()), blurb: a.blurb })),
+  { href: "https://atomreaction.in/how-to-play", local: "/atom-reaction/how-to-play", title: "How to play", blurb: "The complete rules, critical mass numbers and a worked example of a chain reaction." },
+  { href: "https://atomreaction.in/chain-reaction-strategy", local: "/atom-reaction/strategy", title: "Strategy guide", blurb: "Ten practical tips for the opening, middle game, endgame and Battle Royale." },
+  { href: "https://atomreaction.in/guides/game-modes", local: "/atom-reaction/modes", title: "Game modes", blurb: "Online rooms, bots, pass and play, daily puzzle and Battle Royale explained." },
+  { href: "https://atomreaction.in/faq", local: "/atom-reaction/faq", title: "FAQ", blurb: "Quick answers about players, bots, accounts and installing the game." },
+  ...articles.map((a) => ({ href: `https://atomreaction.in/guides/${a.slug}`, local: `/atom-reaction/${a.slug}`, title: a.h1.replace(/^Atom Reaction /, "").replace(/^./, (c) => c.toUpperCase()), blurb: a.blurb })),
 ];

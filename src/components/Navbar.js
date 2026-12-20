@@ -36,10 +36,10 @@ function Navbar() {
                 <Link className="nav-link" aria-current="page" href="/">Atom Reaction</Link>
               </li>
               <li className="nav-item">
-                <Link className="nav-link" aria-current="page" href="/atom-reaction/how-to-play">How to play</Link>
+                <Link className="nav-link" aria-current="page" href="https://atomreaction.in/how-to-play">How to play</Link>
               </li>
               <li className="nav-item">
-                <Link className="nav-link" aria-current="page" href="/atom-reaction/strategy">Strategy</Link>
+                <Link className="nav-link" aria-current="page" href="https://atomreaction.in/chain-reaction-strategy">Strategy</Link>
               </li>
               <li className="nav-item">
                 <Link className="nav-link" aria-current="page" href="/videos">Videos</Link>

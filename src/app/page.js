@@ -140,10 +140,10 @@ export default function Home() {
       <section className={styles.more}>
         <h2>Learn and explore</h2>
         <ul>
-          <li><Link href="/atom-reaction/how-to-play">Atom Reaction: how to play</Link></li>
-          <li><Link href="/atom-reaction/strategy">Atom Reaction: strategy guide</Link></li>
-          <li><Link href="/atom-reaction/modes">Atom Reaction: game modes</Link></li>
-          <li><Link href="/atom-reaction/faq">Atom Reaction: FAQ</Link></li>
+          <li><Link href="https://atomreaction.in/how-to-play">Atom Reaction: how to play</Link></li>
+          <li><Link href="https://atomreaction.in/chain-reaction-strategy">Atom Reaction: strategy guide</Link></li>
+          <li><Link href="https://atomreaction.in/guides/game-modes">Atom Reaction: game modes</Link></li>
+          <li><Link href="https://atomreaction.in/faq">Atom Reaction: FAQ</Link></li>
           <li><Link href="/games">All my games</Link></li>
           <li><Link href="/projects">Developer projects</Link></li>
           <li><Link href="/videos">Gameplay and chess videos</Link></li>
