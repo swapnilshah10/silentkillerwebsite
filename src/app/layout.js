@@ -11,7 +11,7 @@ import Spotlight from "@/components/Spotlight";
 export const metadata = {
   metadataBase: new URL("https://silentkillerop.me"),
   title: {
-    default: "Atom Reaction: Free Online Strategy Game | SilentKillerOP",
+    default: "Free Browser Games by Swapnil Shah | SilentKillerOP",
     template: "%s | SilentKillerOP",
   },
   description:
@@ -23,7 +23,7 @@ export const metadata = {
     type: "website",
     siteName: "SilentKillerOP",
     url: "https://silentkillerop.me",
-    title: "Atom Reaction: Free Online Strategy Game | SilentKillerOP",
+    title: "Free Browser Games by Swapnil Shah | SilentKillerOP",
     description: "Free online multiplayer strategy game with rules and guides.",
     images: [{ url: "/profile.png" }],
   },

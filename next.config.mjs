@@ -41,11 +41,14 @@ const nextConfig = {
           ["building-the-bots", "/guides/building-the-bots"],
           ["saving-games-without-slowing-them", "/guides/saving-games-without-slowing-them"],
         ];
-        return pairs.map(([from, to]) => ({
-          source: `/atom-reaction/${from}`,
-          destination: `${game}${to}`,
-          statusCode: 301,
-        }));
+        return [
+          { source: "/atom-reaction", destination: `${game}/`, statusCode: 301 },
+          ...pairs.map(([from, to]) => ({
+            source: `/atom-reaction/${from}`,
+            destination: `${game}${to}`,
+            statusCode: 301,
+          })),
+        ];
       },
       async headers() {
         return [
