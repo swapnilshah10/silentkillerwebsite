@@ -24,7 +24,7 @@ const games = [
       "Dice Chess keeps the board and pieces of normal chess but adds a roll of the dice to every turn. The dice decide which type of piece you are allowed to move, so you can no longer plan a perfect line in advance. You have to adapt to what the roll gives you.",
       "It rewards flexible thinking: a great plan can be stalled by a bad roll, and a quiet position can suddenly turn tactical. It is a good way to play chess with friends who find regular games too predictable.",
       "Tip: keep several pieces of different types developed and protected, so almost any roll gives you a useful move.",
-      "You can play on one screen or send a friend an invite link for a live online game. There is also a classic chess mode with full rules, seven time controls, takebacks, and a move list you can click through to replay the game. New to it? Start with the Dice Chess guides: how to play, the full rules, strategy tips, and an odds calculator that shows how likely you are to roll the piece you need (all at dicechess.silentkillerop.me).",
+      "You can play on one screen or send a friend an invite link for a live online game. There is also a Normal chess mode: standard moves with castling, en passant and promotion, but check is not enforced, so you can ignore a check and the game ends when a king is captured. It has seven time controls, takebacks, and a move list you can click through to replay the game. New to it? Start with the Dice Chess guides: how to play, the full rules, strategy tips, and an odds calculator that shows how likely you are to roll the piece you need (all at dicechess.silentkillerop.me).",
     ],
   },
   {
