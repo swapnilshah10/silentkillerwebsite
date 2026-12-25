@@ -12,7 +12,7 @@ const Projects = () => {
     },
     {
       title: 'Dice Chess',
-      description: 'A chess variant where the dice roll decides which piece you can move, plus a full-rules classic chess mode. Invite-a-friend online play over a server-authoritative WebSocket backend, time controls, takebacks, move history, and 22 guide pages. Runs in a hardened read-only container.',
+      description: 'A chess variant where the dice roll decides which piece you can move, plus a Normal chess mode where check is not enforced and capturing the king wins. Invite-a-friend online play over a server-authoritative WebSocket backend, time controls, takebacks, move history, and 22 guide pages. Runs in a hardened read-only container.',
       technologies: ['Next.js', 'TypeScript', 'WebSockets', 'Node.js'],
       link: 'https://dicechess.silentkillerop.me',
     },
