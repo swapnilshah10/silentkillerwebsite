@@ -62,9 +62,10 @@ const Projects = () => {
       technologies: ['Go', 'PostgreSQL', 'React'],
     },
     {
-      title: 'Personal Diary',
-      description: 'Private journaling web app.',
-      technologies: ['Next.js', 'SQLite'],
+      title: 'Aura: Personal AI Diary',
+      description: 'A diary with one entry per day. A self-hosted AI model fixes grammar, scores and summarises each day, and draws a year heatmap with mood trends. Installable, with reminders, search, voice entry and export.',
+      technologies: ['Next.js', 'TypeScript', 'SQLite', 'Prisma', 'Docker'],
+      link: 'https://aura.silentkillerop.me',
     },
     {
       title: 'Top 1% Profile Optimizer',
